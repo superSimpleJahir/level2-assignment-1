@@ -64,7 +64,7 @@ A comprehensive guide on how **Encapsulation, Abstraction, Inheritance, and Poly
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/superSimpleJahir/level2-assignment-1.git
     ```
 2.  **Run the solutions**:
     You can use `ts-node` to run the solutions file directly:
