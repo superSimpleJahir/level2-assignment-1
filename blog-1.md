@@ -399,8 +399,13 @@ type User = {
   name: string;
 };
 
-function isUser(value: any): value is User {
-  return typeof value === "object" && value !== null && "name" in value;
+function isUser(value: unknown): value is User {
+  return (
+    typeof value === "object" &&
+    value !== null &&
+    "name" in value &&
+    typeof (value as any).name === "string"
+  );
 }
 ```
 

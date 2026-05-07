@@ -107,22 +107,30 @@ It creates flexible and scalable systems.
 ## Example
 
 ```ts
-class Cat {
+interface Animal {
+  sound(): void;
+}
+
+class Cat implements Animal {
   sound() {
     console.log("Meow");
   }
 }
 
-class Dog {
+class Dog implements Animal {
   sound() {
     console.log("Bark");
   }
 }
+
+function makeAnimalSound(animal: Animal) {
+  animal.sound();
+}
 ```
 
-Both classes use the same method name but behave differently.
+Both classes implement the same interface but behave differently.
 
-This helps write dynamic and reusable logic.
+The `makeAnimalSound` function can accept any object that follows the `Animal` interface, demonstrating flexibility.
 
 ---
 
@@ -164,7 +172,3 @@ The four pillars of OOP work together to make TypeScript applications cleaner an
 - Polymorphism creates flexibility
 
 Together, they help developers build scalable and maintainable software with less complexity.
-
----
-
-Happy Coding 🚀

@@ -461,10 +461,10 @@ You can even combine them.
 # Example
 
 ```ts
-type EditableUser = Pick<Omit<User, "password">, "name" | "email">;
+type UpdateUserData = Partial<Pick<User, "name" | "email">>;
 ```
 
-This creates a type with only editable safe fields.
+This creates a type where only `name` and `email` are allowed, and they are both optional (useful for update forms).
 
 ---
 
@@ -652,7 +652,3 @@ In professional TypeScript applications, mastering utility types like `Pick` and
 - They keep code DRY
 - Derived types stay connected to the master interface
 - Easier refactoring and maintenance
-
----
-
-Happy Coding 🚀

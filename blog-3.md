@@ -113,6 +113,20 @@ while remaining strictly typed.
 
 ---
 
+# Generic Constraints
+
+Sometimes you want to use Generics but limit which types can be passed. This is called a **Generic Constraint**.
+
+```ts
+function getLength<T extends { length: number }>(item: T): number {
+  return item.length;
+}
+```
+
+Now, TypeScript only allows types that have a `.length` property (like strings or arrays). This prevents errors while keeping the code reusable.
+
+---
+
 # Benefits of Generics
 
 - Reusable code
@@ -131,7 +145,3 @@ Generics are one of the most powerful features in TypeScript.
 They help developers write flexible and reusable code while preserving strict typing.
 
 Instead of sacrificing safety for reusability, Generics give you both at the same time.
-
----
-
-Happy Coding 🚀
